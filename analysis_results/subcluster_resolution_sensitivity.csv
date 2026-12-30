@@ -1,0 +1,16 @@
+parent_state,resolution,n_cells,n_subclusters,min_cluster_cells,clusters_under_1pct,cluster_sizes
+Classical-like (CM),0.4,4654,3,1081,0,0:2018; 1:1555; 2:1081
+Classical-like (CM),0.6,4654,3,1083,0,0:1993; 1:1578; 2:1083
+Classical-like (CM),0.8,4654,4,864,0,0:1158; 1:864; 2:1645; 3:987
+Classical-like (CM),1.0,4654,6,177,0,0:898; 1:1488; 2:177; 3:895; 4:980; 5:216
+Classical-like (CM),1.2,4654,7,199,0,0:777; 1:1167; 2:801; 3:199; 4:939; 5:522; 6:249
+Intermediate-like (IM),0.4,1119,2,350,0,0:769; 1:350
+Intermediate-like (IM),0.6,1119,4,35,0,0:536; 1:233; 2:315; 3:35
+Intermediate-like (IM),0.8,1119,6,35,0,0:267; 1:181; 2:98; 3:224; 4:314; 5:35
+Intermediate-like (IM),1.0,1119,7,54,0,0:165; 1:185; 2:148; 3:107; 4:165; 5:295; 6:54
+Intermediate-like (IM),1.2,1119,7,56,0,0:176; 1:181; 2:154; 3:104; 4:155; 5:293; 6:56
+Lymphoid-like (T/NK),0.4,316,3,41,0,0:41; 1:107; 2:168
+Lymphoid-like (T/NK),0.6,316,3,41,0,0:41; 1:107; 2:168
+Lymphoid-like (T/NK),0.8,316,3,44,0,0:44; 1:107; 2:165
+Lymphoid-like (T/NK),1.0,316,4,43,0,0:43; 1:107; 2:89; 3:77
+Lymphoid-like (T/NK),1.2,316,5,32,0,0:46; 1:106; 2:62; 3:70; 4:32

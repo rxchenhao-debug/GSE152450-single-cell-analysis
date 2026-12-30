@@ -1,0 +1,14 @@
+{
+  "input_file": "GSE152450_RAW\\GSM4616047_scRNA-Seq_of_enriched_monocytes_matrix.txt.gz",
+  "sha256": "4336145b5a97253cac7e74f2e7d6eea0b907ff0313c85cf1342d712249e4f580",
+  "cells": 8880,
+  "genes": 36720,
+  "duplicate_gene_symbols": 0,
+  "gene_identifier_type": "gene symbols",
+  "nonzero_counts": 9734077,
+  "header_columns_including_two_metadata": 36722,
+  "data_row_width_distribution": {
+    "36723": 8880
+  },
+  "metadata_offset_note": "Data rows have three metadata fields; third field is SampleTag call; header omits its label."
+}

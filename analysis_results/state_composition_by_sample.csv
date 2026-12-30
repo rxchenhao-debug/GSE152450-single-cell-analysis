@@ -1,0 +1,13 @@
+sample_tag,sample_id,condition,state,cells,fraction_pct
+SampleTag06_hs,HI1,Healthy,Classical-like (CM),752,74.6772591857001
+SampleTag06_hs,HI1,Healthy,Intermediate-like (IM),195,19.36444885799404
+SampleTag06_hs,HI1,Healthy,Lymphoid-like (T/NK),60,5.958291956305859
+SampleTag07_hs,HI2,Healthy,Classical-like (CM),968,72.34678624813154
+SampleTag07_hs,HI2,Healthy,Intermediate-like (IM),248,18.53512705530643
+SampleTag07_hs,HI2,Healthy,Lymphoid-like (T/NK),122,9.118086696562033
+SampleTag08_hs,KD1,KD,Classical-like (CM),1984,80.6176351076798
+SampleTag08_hs,KD1,KD,Intermediate-like (IM),376,15.278342137342543
+SampleTag08_hs,KD1,KD,Lymphoid-like (T/NK),101,4.104022754977652
+SampleTag09_hs,KD2,KD,Classical-like (CM),950,74.0452065471551
+SampleTag09_hs,KD2,KD,Intermediate-like (IM),300,23.38269680436477
+SampleTag09_hs,KD2,KD,Lymphoid-like (T/NK),33,2.572096648480125

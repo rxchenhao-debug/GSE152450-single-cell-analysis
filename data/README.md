@@ -1,0 +1,1 @@
+Place the GEO processed matrix GSM4616047_scRNA-Seq_of_enriched_monocytes_matrix.txt.gz in this directory before running the pipeline. Obtain it from the supplementary files for GSE152450 at https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152450. The matrix is intentionally excluded from this repository.

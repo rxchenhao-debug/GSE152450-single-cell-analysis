@@ -1,0 +1,13 @@
+"state","sample_id","condition","cells","raw_pseudobulk_umi","tmm_effective_library_size"
+"Classical-like (CM)","HI1","Healthy",752,2605414,2626132.42040898
+"Classical-like (CM)","HI2","Healthy",968,3509402,3476283.69347604
+"Classical-like (CM)","KD1","KD",1984,8275136,7551754.89142986
+"Classical-like (CM)","KD2","KD",950,3032894,3328606.95028709
+"Intermediate-like (IM)","HI1","Healthy",195,716164,714553.104255094
+"Intermediate-like (IM)","HI2","Healthy",248,907431,890292.459508225
+"Intermediate-like (IM)","KD1","KD",376,1614790,1603712.07511215
+"Intermediate-like (IM)","KD2","KD",300,1174019,1207601.57305932
+"Lymphoid-like (T/NK)","HI1","Healthy",60,88262,86502.4170816594
+"Lymphoid-like (T/NK)","HI2","Healthy",122,180371,179868.599662727
+"Lymphoid-like (T/NK)","KD1","KD",101,144788,148766.348427178
+"Lymphoid-like (T/NK)","KD2","KD",33,75260,74946.0866655375

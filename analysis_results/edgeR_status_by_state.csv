@@ -1,0 +1,4 @@
+"state","status","reason","profiles","genes_tested"
+"Classical-like (CM)","tested","edgeR robust quasi-likelihood; FDR adjusted within state",4,10305
+"Intermediate-like (IM)","tested","edgeR robust quasi-likelihood; FDR adjusted within state",4,7856
+"Lymphoid-like (T/NK)","tested","edgeR robust quasi-likelihood; FDR adjusted within state",4,2345

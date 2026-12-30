@@ -1,0 +1,7 @@
+resolution_key,clusters,min_cluster_cells,clusters_under_1pct,smallest_cluster_pct,adjusted_rand_index
+leiden_r0_4,6.0,315.0,0.0,5.173263261619313,
+leiden_r0_8,7.0,107.0,0.0,1.757267203153227,
+leiden_r1_2,8.0,107.0,0.0,1.757267203153227,
+ARI leiden_r0_4 vs leiden_r0_8,,,,,0.9373383320192296
+ARI leiden_r0_8 vs leiden_r1_2,,,,,0.7532125585581705
+ARI leiden_r0_4 vs leiden_r1_2,,,,,0.7591847945699438

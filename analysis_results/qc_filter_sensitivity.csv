@@ -1,0 +1,11 @@
+filter,sample_tag,sample_id,condition,cells
+main,SampleTag06_hs,HI1,Healthy,1007
+main,SampleTag07_hs,HI2,Healthy,1338
+main,SampleTag08_hs,KD1,KD,2461
+main,SampleTag09_hs,KD2,KD,1283
+main,TOTAL,,,6089
+strict,SampleTag06_hs,HI1,Healthy,891
+strict,SampleTag07_hs,HI2,Healthy,1161
+strict,SampleTag08_hs,KD1,KD,2157
+strict,SampleTag09_hs,KD2,KD,851
+strict,TOTAL,,,5060

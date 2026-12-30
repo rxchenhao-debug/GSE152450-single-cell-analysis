@@ -1,0 +1,4 @@
+state,status,genes_tested,FDR_lt_0.05,leading_genes_logFC_FDR
+Classical-like (CM),tested,10305,23,"CLU (+6.28, FDR 0.00705), LLNLR.470E3.1 (-6.96, FDR 0.0139), MS4A4A (+3.74, FDR 0.0139), CXCL10 (-3.62, FDR 0.0139), RP11.203B4.1 (-4.46, FDR 0.0147)"
+Intermediate-like (IM),tested,7856,144,"C1QB (+2.87, FDR 0.000156), MARCO (+3.79, FDR 0.000156), CXCR4 (-1.47, FDR 0.000156), C1QC (+5.11, FDR 0.000156), TMEM176B (+1.45, FDR 0.000156)"
+Lymphoid-like (T/NK),tested,2345,7,"TXNIP (-1.38, FDR 0.000545), CXCR4 (-1.26, FDR 0.00966), IL7R (-1.74, FDR 0.00966), HSP90AA1 (+1.00, FDR 0.0122), FYB1 (-1.12, FDR 0.0378)"

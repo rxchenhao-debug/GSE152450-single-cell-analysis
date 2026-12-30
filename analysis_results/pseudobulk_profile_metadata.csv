@@ -1,0 +1,13 @@
+sample_tag,sample_id,condition,state,cells,library_umi
+SampleTag06_hs,HI1,Healthy,Classical-like (CM),752,2626964
+SampleTag06_hs,HI1,Healthy,Intermediate-like (IM),195,733099
+SampleTag06_hs,HI1,Healthy,Lymphoid-like (T/NK),60,108001
+SampleTag07_hs,HI2,Healthy,Classical-like (CM),968,3538841
+SampleTag07_hs,HI2,Healthy,Intermediate-like (IM),248,929118
+SampleTag07_hs,HI2,Healthy,Lymphoid-like (T/NK),122,221060
+SampleTag08_hs,KD1,KD,Classical-like (CM),1984,8342709
+SampleTag08_hs,KD1,KD,Intermediate-like (IM),376,1651383
+SampleTag08_hs,KD1,KD,Lymphoid-like (T/NK),101,178662
+SampleTag09_hs,KD2,KD,Classical-like (CM),950,3062535
+SampleTag09_hs,KD2,KD,Intermediate-like (IM),300,1202510
+SampleTag09_hs,KD2,KD,Lymphoid-like (T/NK),33,94655

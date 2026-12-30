@@ -7,7 +7,7 @@
 - GEO accession GSE152450: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152450
 - 论文 DOI 10.2147/JIR.S293993: https://doi.org/10.2147/JIR.S293993
 - 处理后的表达矩阵需从 GEO supplementary files 单独下载。仓库不包含原始矩阵、FASTQ 或逐细胞表达对象。
-- 样本标签映射见 metadata/sample_manifest.csv。
+- 样本标签到样本代号和组别的映射见 metadata/sample_manifest.csv。公开副本不包含 sample-tag 核苷酸序列。
 
 ## 分析设计和限制
 
@@ -39,5 +39,4 @@ setup.ps1 使用 Python Launcher 创建项目内的 .venv，安装 requirements.
 ## 主要结果
 
 已纳入共享坐标的 Healthy/KD 聚类图、细分亚群图、QC 图、亚群注释汇总、伪总体 edgeR 结果和样本诊断。亚群名称属于基于 marker 的候选描述。每组只有两个供者，不应将供者偏倚或探索性差异直接解释为 KD 特异的细胞状态。
-
 

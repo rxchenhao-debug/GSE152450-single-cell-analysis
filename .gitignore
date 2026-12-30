@@ -1,0 +1,31 @@
+# Raw public GEO input is downloaded locally and is not committed.
+/data/*
+!/data/README.md
+!/data/.gitkeep
+
+# Virtual environments, local caches, and R libraries.
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+/analysis_results/mplconfig/
+/analysis_results/numba_cache/
+/analysis_results/run_gse152450_scanpy.py
+/analysis_results/run_gse152450_edgeR.R
+/analysis_results/finalize_gse152450_report.py
+/Rlib_project/
+/.Rlib/
+
+# Large or per-cell artifacts generated during a full run.
+/analysis_results/GSE152450_qc_annotated.h5ad
+/analysis_results/cell_*.csv
+/analysis_results/scDblFinder_calls.csv
+/analysis_results/scDblFinder_cell_metadata.csv
+/analysis_results/scDblFinder_counts_genes_by_cells.mtx*
+/analysis_results/scDblFinder_gene_names.txt
+/analysis_results/scDblFinder_*.mtx*
+
+# Editor and operating-system files.
+.DS_Store
+Thumbs.db
+*.Rhistory

@@ -1,0 +1,5 @@
+sample_tag,sample_id,condition,timepoint
+SampleTag06_hs,HI1,Healthy,well-child check
+SampleTag07_hs,HI2,Healthy,well-child check
+SampleTag08_hs,KD1,KD,acute KD
+SampleTag09_hs,KD2,KD,acute KD

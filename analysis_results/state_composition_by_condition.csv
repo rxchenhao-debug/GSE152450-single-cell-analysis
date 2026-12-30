@@ -1,0 +1,7 @@
+condition,state,mean_fraction_pct,sd_fraction_pct,n_samples,mean_cells
+Healthy,Classical-like (CM),73.51202271691582,1.6478932175264662,2,860.0
+Healthy,Intermediate-like (IM),18.949787956650233,0.5864190704662615,2,221.5
+Healthy,Lymphoid-like (T/NK),7.538189326433946,2.234312287992726,2,91.0
+KD,Classical-like (CM),77.33142082741745,4.647408804011149,2,1467.0
+KD,Intermediate-like (IM),19.330519470853655,5.730644142192261,2,338.0
+KD,Lymphoid-like (T/NK),3.338059701728888,1.0832353381811062,2,67.0
